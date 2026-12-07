@@ -7,3 +7,6 @@ Wazuh SIEM 실시간 로그를 수집하여 **PyOD(Isolation Forest)**로 이상
 - 📄 **[Anomaly Score 기반 탐지 방법](./Anomaly%20Score%20기반%20탐지%20방법.md)**
 - 📄 **[Anomaly Score 점수 기준](./Anomaly%20Score%20점수%20기준.md)**
 - 📄 **[공격 시나리오 실제 확인](./공격%20시나리오%20실제%20확인.md)** (SSH Brute Force, Port Scan, SQLi, DoS, XSS 검증 결과)
+
+## 프롬프트 생성 결과 스크린샷
+<img width="1218" height="1323" alt="image" src="https://github.com/user-attachments/assets/7f77b83a-0800-42b5-be07-3b07e794a46a" />
